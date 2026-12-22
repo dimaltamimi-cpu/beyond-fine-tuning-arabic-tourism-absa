@@ -1,0 +1,56 @@
+{
+  "price": {
+    "svm__C": 2,
+    "svm__class_weight": "balanced",
+    "tfidf__min_df": 2,
+    "tfidf__ngram_range": [
+      1,
+      1
+    ]
+  },
+  "cleanliness": {
+    "svm__C": 2,
+    "svm__class_weight": "balanced",
+    "tfidf__min_df": 2,
+    "tfidf__ngram_range": [
+      1,
+      2
+    ]
+  },
+  "facilities": {
+    "svm__C": 1,
+    "svm__class_weight": "balanced",
+    "tfidf__min_df": 1,
+    "tfidf__ngram_range": [
+      1,
+      2
+    ]
+  },
+  "staff_service": {
+    "svm__C": 2,
+    "svm__class_weight": "balanced",
+    "tfidf__min_df": 2,
+    "tfidf__ngram_range": [
+      1,
+      1
+    ]
+  },
+  "environment": {
+    "svm__C": 5,
+    "svm__class_weight": null,
+    "tfidf__min_df": 1,
+    "tfidf__ngram_range": [
+      1,
+      2
+    ]
+  },
+  "overall_experience": {
+    "svm__C": 1,
+    "svm__class_weight": "balanced",
+    "tfidf__min_df": 1,
+    "tfidf__ngram_range": [
+      1,
+      1
+    ]
+  }
+}

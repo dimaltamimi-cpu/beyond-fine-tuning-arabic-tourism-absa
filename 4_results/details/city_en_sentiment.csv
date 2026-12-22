@@ -1,0 +1,97 @@
+city_en,aspect,Negative,Neutral,Positive,Not mentioned
+Abha,cleanliness,44,1,23,726
+Abha,environment,91,23,614,66
+Abha,facilities,104,30,184,476
+Abha,overall_experience,132,24,337,301
+Abha,price,140,13,18,623
+Abha,staff_service,52,5,94,643
+Al Ahsa,cleanliness,4,0,25,274
+Al Ahsa,environment,18,9,235,41
+Al Ahsa,facilities,26,5,17,255
+Al Ahsa,overall_experience,29,7,89,178
+Al Ahsa,price,202,0,3,98
+Al Ahsa,staff_service,22,0,11,270
+Al Baha,cleanliness,60,2,28,498
+Al Baha,environment,160,38,299,91
+Al Baha,facilities,108,30,106,344
+Al Baha,overall_experience,261,97,179,51
+Al Baha,price,235,11,17,325
+Al Baha,staff_service,78,4,68,438
+Al Khobar,cleanliness,0,0,1,119
+Al Khobar,environment,1,0,76,43
+Al Khobar,facilities,0,0,0,120
+Al Khobar,overall_experience,1,0,91,28
+Al Khobar,price,17,0,0,103
+Al Khobar,staff_service,0,0,85,35
+AlUla,cleanliness,0,0,2,62
+AlUla,environment,1,1,54,8
+AlUla,facilities,3,0,30,31
+AlUla,overall_experience,3,2,32,27
+AlUla,price,22,0,0,42
+AlUla,staff_service,0,0,5,59
+Dammam,cleanliness,11,0,16,142
+Dammam,environment,3,8,144,14
+Dammam,facilities,1,0,35,133
+Dammam,overall_experience,11,0,52,106
+Dammam,price,68,11,11,79
+Dammam,staff_service,5,0,11,153
+Hail,cleanliness,2,0,2,26
+Hail,environment,3,0,25,2
+Hail,facilities,7,0,2,21
+Hail,overall_experience,2,0,11,17
+Hail,price,2,0,0,28
+Hail,staff_service,3,0,4,23
+Jazan,cleanliness,2,0,10,76
+Jazan,environment,1,3,81,3
+Jazan,facilities,22,1,18,47
+Jazan,overall_experience,2,0,33,53
+Jazan,price,2,1,5,80
+Jazan,staff_service,3,0,3,82
+Jeddah,cleanliness,0,0,0,14
+Jeddah,environment,3,0,10,1
+Jeddah,facilities,0,0,0,14
+Jeddah,overall_experience,2,0,8,4
+Jeddah,price,5,0,0,9
+Jeddah,staff_service,0,0,3,11
+KAEC,cleanliness,2,1,38,58
+KAEC,environment,0,1,97,1
+KAEC,facilities,6,3,44,46
+KAEC,overall_experience,2,1,25,71
+KAEC,price,5,0,2,92
+KAEC,staff_service,0,0,0,99
+Madinah,cleanliness,6,1,20,400
+Madinah,environment,42,18,338,29
+Madinah,facilities,34,6,124,263
+Madinah,overall_experience,43,15,190,179
+Madinah,price,70,6,25,326
+Madinah,staff_service,17,1,73,336
+Riyadh,cleanliness,0,0,29,121
+Riyadh,environment,2,7,138,3
+Riyadh,facilities,3,5,30,112
+Riyadh,overall_experience,3,3,80,64
+Riyadh,price,21,3,11,115
+Riyadh,staff_service,2,2,45,101
+Tabuk,cleanliness,0,0,1,11
+Tabuk,environment,0,0,10,2
+Tabuk,facilities,1,0,1,10
+Tabuk,overall_experience,0,0,7,5
+Tabuk,price,0,0,0,12
+Tabuk,staff_service,1,0,3,8
+Taif,cleanliness,21,1,31,417
+Taif,environment,17,12,381,60
+Taif,facilities,63,25,123,259
+Taif,overall_experience,53,82,251,84
+Taif,price,125,25,40,280
+Taif,staff_service,35,1,25,409
+Unknown,cleanliness,0,0,0,1
+Unknown,environment,0,0,1,0
+Unknown,facilities,0,0,0,1
+Unknown,overall_experience,0,0,1,0
+Unknown,price,0,0,0,1
+Unknown,staff_service,0,0,0,1
+Yanbu,cleanliness,10,0,87,112
+Yanbu,environment,4,2,191,12
+Yanbu,facilities,35,6,49,119
+Yanbu,overall_experience,4,0,74,131
+Yanbu,price,2,0,1,206
+Yanbu,staff_service,1,0,1,207

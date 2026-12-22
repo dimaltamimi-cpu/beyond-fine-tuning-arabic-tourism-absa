@@ -1,0 +1,5 @@
+name,lr,epochs,seed,best_epoch,validation_macro_f1,checkpoint,text_col
+baseline,2e-05,3,48,3,0.6496479097748749,/kaggle/working/tourism_results/baseline.pt,review_clean
+experiment_1,2e-05,5,48,5,0.6718086165286691,/kaggle/working/tourism_results/experiment_1.pt,review_clean
+experiment_2,3e-05,5,48,5,0.6721529464022415,/kaggle/working/tourism_results/experiment_2.pt,review_clean
+experiment_3,1e-05,5,48,5,0.6506707287447239,/kaggle/working/tourism_results/experiment_3.pt,review_clean

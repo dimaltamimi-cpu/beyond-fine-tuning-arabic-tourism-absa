@@ -1,0 +1,25 @@
+place_type_en,aspect,Negative,Neutral,Positive,Not mentioned
+Garden,cleanliness,87,3,206,974
+Garden,environment,191,38,904,137
+Garden,facilities,196,50,316,708
+Garden,overall_experience,328,165,447,330
+Garden,price,304,33,56,877
+Garden,staff_service,99,6,89,1076
+Museum,cleanliness,4,0,7,400
+Museum,environment,16,11,372,12
+Museum,facilities,5,5,23,378
+Museum,overall_experience,14,4,290,103
+Museum,price,42,8,14,347
+Museum,staff_service,12,2,111,286
+Park,cleanliness,50,2,41,680
+Park,environment,62,41,541,129
+Park,facilities,104,27,189,453
+Park,overall_experience,98,46,316,313
+Park,price,210,19,36,508
+Park,staff_service,38,3,128,604
+مكان تراثي وتاريخي ,cleanliness,21,1,59,1003
+مكان تراثي وتاريخي ,environment,77,32,877,98
+مكان تراثي وتاريخي ,facilities,108,29,235,712
+مكان تراثي وتاريخي ,overall_experience,108,16,407,553
+مكان تراثي وتاريخي ,price,360,10,27,687
+مكان تراثي وتاريخي ,staff_service,70,2,103,909

@@ -1,0 +1,32 @@
+[
+  {
+    "name": "ablation_seed_48",
+    "lr": 3e-05,
+    "epochs": 5,
+    "seed": 48,
+    "best_epoch": 5,
+    "validation_macro_f1": 0.6759390068162406,
+    "checkpoint": "/kaggle/working/tourism_results/ablation_seed_48.pt",
+    "text_col": "review"
+  },
+  {
+    "name": "ablation_seed_42",
+    "lr": 3e-05,
+    "epochs": 5,
+    "seed": 42,
+    "best_epoch": 5,
+    "validation_macro_f1": 0.6779076482685452,
+    "checkpoint": "/kaggle/working/tourism_results/ablation_seed_42.pt",
+    "text_col": "review"
+  },
+  {
+    "name": "ablation_seed_123",
+    "lr": 3e-05,
+    "epochs": 5,
+    "seed": 123,
+    "best_epoch": 5,
+    "validation_macro_f1": 0.6838655577784247,
+    "checkpoint": "/kaggle/working/tourism_results/ablation_seed_123.pt",
+    "text_col": "review"
+  }
+]

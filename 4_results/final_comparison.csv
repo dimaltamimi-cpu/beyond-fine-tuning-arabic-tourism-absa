@@ -1,0 +1,64 @@
+domain,model,aspect,mean,std
+tourism_test,svm,cleanliness,0.5110985551699088,
+tourism_test,svm,environment,0.5077558127007037,
+tourism_test,svm,facilities,0.5547376106855155,
+tourism_test,svm,overall_experience,0.5572762828487691,
+tourism_test,svm,price,0.5726455664064496,
+tourism_test,svm,staff_service,0.5083223954621507,
+tourism_test,svm,Overall macro average,0.5353060372122496,
+tourism_test,marbert,cleanliness,0.6490794561659501,0.025035150138279134
+tourism_test,marbert,environment,0.636792926766788,0.014008067850190478
+tourism_test,marbert,facilities,0.6579870978144391,0.03818109061038327
+tourism_test,marbert,overall_experience,0.6506934153095175,0.0086157534028129
+tourism_test,marbert,price,0.6764925667941846,0.022263055846365398
+tourism_test,marbert,staff_service,0.6600650852003439,0.011651804784102215
+tourism_test,marbert,Overall macro average,0.6551850913418705,0.0073310232295835
+tourism_test,llm_zero_shot,cleanliness,0.1685770750988142,
+tourism_test,llm_zero_shot,environment,0.4425924328675751,
+tourism_test,llm_zero_shot,facilities,0.2140921364377317,
+tourism_test,llm_zero_shot,overall_experience,0.388844535795637,
+tourism_test,llm_zero_shot,price,0.4360684168023617,
+tourism_test,llm_zero_shot,staff_service,0.3124002822778596,
+tourism_test,llm_zero_shot,Overall macro average,0.32709581321332987,
+tourism_test,llm_few_shot,cleanliness,0.6131129207003809,
+tourism_test,llm_few_shot,environment,0.4613257855853165,
+tourism_test,llm_few_shot,facilities,0.432982896222237,
+tourism_test,llm_few_shot,overall_experience,0.4227817740044752,
+tourism_test,llm_few_shot,price,0.5293012213551721,
+tourism_test,llm_few_shot,staff_service,0.5311225719607245,
+tourism_test,llm_few_shot,Overall macro average,0.4984378616380511,
+tourism_test,ablation,cleanliness,0.64500246981628,0.013331070123454875
+tourism_test,ablation,environment,0.643343970104166,0.010001878384265318
+tourism_test,ablation,facilities,0.685577954723002,0.027168639591606623
+tourism_test,ablation,overall_experience,0.6632931691063951,0.005410949427811994
+tourism_test,ablation,price,0.6876330328060591,0.05952665785502279
+tourism_test,ablation,staff_service,0.6576704599879277,0.009606779095060242
+tourism_test,ablation,Overall macro average,0.6637535094239717,0.008730830935942681
+hotel_test,svm,cleanliness,0.3919956140350877,
+hotel_test,svm,environment,0.2763245854550202,
+hotel_test,svm,facilities,0.2336076739338414,
+hotel_test,svm,overall_experience,0.2767263477932555,
+hotel_test,svm,price,0.3651433691756272,
+hotel_test,svm,staff_service,0.4604036309403664,
+hotel_test,svm,Overall macro average,0.33403353688886644,
+hotel_test,marbert,cleanliness,0.564249761181311,0.008456112990844812
+hotel_test,marbert,environment,0.3394801415305347,0.033566370323498705
+hotel_test,marbert,facilities,0.4021966524284002,0.04623672655429108
+hotel_test,marbert,overall_experience,0.2958003410167283,0.015955870164062188
+hotel_test,marbert,price,0.5144436230091675,0.01661608727095121
+hotel_test,marbert,staff_service,0.5799826239211187,0.00894446684782452
+hotel_test,marbert,Overall macro average,0.44935885718121,0.014911305232911039
+hotel_test,llm_zero_shot,cleanliness,0.1922958459103224,
+hotel_test,llm_zero_shot,environment,0.226586781340102,
+hotel_test,llm_zero_shot,facilities,0.213985760971055,
+hotel_test,llm_zero_shot,overall_experience,0.148277390052066,
+hotel_test,llm_zero_shot,price,0.4917582417582418,
+hotel_test,llm_zero_shot,staff_service,0.4560007306700819,
+hotel_test,llm_zero_shot,Overall macro average,0.28815079178364483,
+hotel_test,llm_few_shot,cleanliness,0.5934425977932262,
+hotel_test,llm_few_shot,environment,0.3729285734246462,
+hotel_test,llm_few_shot,facilities,0.4740804701170555,
+hotel_test,llm_few_shot,overall_experience,0.1648565208786859,
+hotel_test,llm_few_shot,price,0.4076923076923077,
+hotel_test,llm_few_shot,staff_service,0.6101013495818566,
+hotel_test,llm_few_shot,Overall macro average,0.4371836365812964,

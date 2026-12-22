@@ -1,0 +1,32 @@
+[
+  {
+    "name": "experiment_2",
+    "lr": 3e-05,
+    "epochs": 5,
+    "seed": 48,
+    "best_epoch": 5,
+    "validation_macro_f1": 0.6721529464022415,
+    "checkpoint": "/kaggle/working/tourism_results/experiment_2.pt",
+    "text_col": "review_clean"
+  },
+  {
+    "name": "marbert_seed_42",
+    "lr": 3e-05,
+    "epochs": 5,
+    "seed": 42,
+    "best_epoch": 5,
+    "validation_macro_f1": 0.6781034200255324,
+    "checkpoint": "/kaggle/working/tourism_results/marbert_seed_42.pt",
+    "text_col": "review_clean"
+  },
+  {
+    "name": "marbert_seed_123",
+    "lr": 3e-05,
+    "epochs": 5,
+    "seed": 123,
+    "best_epoch": 5,
+    "validation_macro_f1": 0.6753260063632239,
+    "checkpoint": "/kaggle/working/tourism_results/marbert_seed_123.pt",
+    "text_col": "review_clean"
+  }
+]

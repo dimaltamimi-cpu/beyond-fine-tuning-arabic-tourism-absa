@@ -1,0 +1,18 @@
+{
+  "source_sha256": "1852b9fd4ca5694f554146e12ff67c7fea246ed869d62e724b166cb1db19080d",
+  "split_seed": 48,
+  "aspects": [
+    "price",
+    "cleanliness",
+    "facilities",
+    "staff_service",
+    "environment",
+    "overall_experience"
+  ],
+  "labels": [
+    "Negative",
+    "Neutral",
+    "Positive",
+    "Not mentioned"
+  ]
+}

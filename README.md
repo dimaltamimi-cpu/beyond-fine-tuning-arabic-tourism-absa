@@ -2,10 +2,10 @@
 IS 0661 Text Mining – Research Project
 Team: Fatima Almabkhout, Danah Altamimi, Abeer Alotaibi
 Supervisor: Dr. Sonia Hashish
+Code repository: https://github.com/dimaltamimi-cpu/arabic-tourism-absa
 
 ## Contents
 - Paper: Beyond Fine-Tuning LLMs and Cross-Domain Robustness for Arabic Tourism Aspect-Based Sentiment Analysis.pdf
-- CONTRIBUTION_AND_AI_USE.md: contribution statement and AI-use disclosure
 - 1_code/: Kaggle notebook, requirements and make_makkah.py (builds Makkah_Hotels_raw.xlsx)
 - 2_data/: tourism splits, hotel data and dataset card
 - 3_annotation/: hotel annotation guide, annotator files, kappa and final labels

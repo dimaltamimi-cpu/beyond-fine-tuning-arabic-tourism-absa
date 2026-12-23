@@ -7,7 +7,7 @@ raw = pd.read_excel('LSAHR_Unbalanced.xlsx')
 makkah = raw[raw['country'] == 'مكة المكرمة'].copy()
 
 # 3. Record the row number of each review in the original file
-makkah['source_reference'] = ('https://github.com/mnskaho/LSAHR_dataset | LSAHR_Unbalanced.xlsx row '
+makkah['source_reference'] = ('LSAHR_Unbalanced.xlsx row '
                               + (makkah.index + 2).astype(str))
 
 # 4. Exclude the 200 reviews that were included in an earlier draft of the annotation file

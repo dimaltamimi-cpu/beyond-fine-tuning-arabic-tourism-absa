@@ -2,7 +2,7 @@
 IS 0661 Text Mining – Research Project
 Team: Fatima Almabkhout, Danah Altamimi, Abeer Alotaibi
 Supervisor: Dr. Sonia Hashish
-Code repository: https://github.com/dimaltamimi-cpu/arabic-tourism-absa
+Code repository: https://github.com/dimaltamimi-cpu/beyond-fine-tuning-arabic-tourism-absa
 
 ## Contents
 - Paper: Beyond Fine-Tuning LLMs and Cross-Domain Robustness for Arabic Tourism Aspect-Based Sentiment Analysis.pdf
